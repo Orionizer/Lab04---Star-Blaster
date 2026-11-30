@@ -185,7 +185,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31640da0c8358b046befd167ed750c7f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Damage
-  damage: 10
+  damage: 20
 --- !u!114 &6559622973121038666
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -198,8 +198,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6190c0913705d2f4ea8dbc1d94d9d123, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
+  isPlayer: 0
+  scoreValue: 50
   health: 50
   HitParticle: {fileID: 7532292514826131990, guid: 98be449969750e54b97e1a17ed4bb57e, type: 3}
+  applyCameraShake: 0
 --- !u!1 &8424369297266004800
 GameObject:
   m_ObjectHideFlags: 0

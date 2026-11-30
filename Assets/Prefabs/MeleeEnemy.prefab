@@ -49,8 +49,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6190c0913705d2f4ea8dbc1d94d9d123, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
+  isPlayer: 0
+  scoreValue: 10
   health: 1
   HitParticle: {fileID: 7532292514826131990, guid: 98be449969750e54b97e1a17ed4bb57e, type: 3}
+  applyCameraShake: 0
 --- !u!114 &5619891932333776615
 MonoBehaviour:
   m_ObjectHideFlags: 0
