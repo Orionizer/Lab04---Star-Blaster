@@ -2,16 +2,20 @@ using UnityEngine;
 
 public class Health : MonoBehaviour
 {
+    [SerializeField] bool isPlayer;
+    [SerializeField] int scoreValue;
     [SerializeField] int health = 50;
     [SerializeField] ParticleSystem HitParticle;
     [SerializeField] bool applyCameraShake;
     CameraShake cameraShake;
     AudioManager audioManager;
+    ScoreManager scoreManager;
 
     void Start()
     {
         cameraShake = Camera.main.GetComponent<CameraShake>();
         audioManager = FindFirstObjectByType<AudioManager>();
+        scoreManager = FindFirstObjectByType<ScoreManager>();
     }
 
     void OnTriggerEnter2D(Collider2D other)
@@ -37,8 +41,17 @@ public class Health : MonoBehaviour
         health -= damage;
         if (health <= 0)
         {
-            Destroy(gameObject);
+            Die();
         }
+    }
+
+    void Die()
+    {
+        if (!isPlayer)
+        {
+            scoreManager.ModifyScore(scoreValue);
+        }
+        Destroy(gameObject);
     }
 
     void PlayHitParticles()
