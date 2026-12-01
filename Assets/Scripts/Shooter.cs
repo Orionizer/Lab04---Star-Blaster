@@ -6,7 +6,7 @@ public class Shooter : MonoBehaviour
     [Header("Base Variables")]
     [SerializeField] GameObject projectilePrefab;
     [SerializeField] float projectileSpeed = 10f;
-    [SerializeField] float projectileLifetime = 5f;
+    [SerializeField] float projectileLifetime = 10f;
     [SerializeField] float baseFireRate = 0.2f;
 
     [Header("AI Variables")]

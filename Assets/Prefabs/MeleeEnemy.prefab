@@ -11,9 +11,9 @@ GameObject:
   - component: {fileID: 1896071134981052997}
   - component: {fileID: 7061903721241968799}
   - component: {fileID: 5619891932333776615}
-  - component: {fileID: 4310835402542572008}
   - component: {fileID: 3546261512381756797}
   - component: {fileID: -7199793101695810195}
+  - component: {fileID: 8537725595363531292}
   m_Layer: 7
   m_Name: MeleeEnemy
   m_TagString: Untagged
@@ -67,18 +67,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Damage
   damage: 50
---- !u!114 &4310835402542572008
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 798715000887613228}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c72bad8910e4bd844ae08e3fa70e364b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MoveEnemy_1
 --- !u!50 &3546261512381756797
 Rigidbody2D:
   serializedVersion: 5
@@ -142,6 +130,18 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 1
+--- !u!114 &8537725595363531292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 798715000887613228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9becd0050357bcb4aa72d79840eebd1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoveEnemy_2
 --- !u!1 &6200286899869861269
 GameObject:
   m_ObjectHideFlags: 0
